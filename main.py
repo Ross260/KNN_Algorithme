@@ -60,7 +60,6 @@ def appliquer_knn(coordonnees, k):
 
 
 # ===Exécution du programme===
-
 k = 3  # Fournir le k
 coordonnees = appliquer_knn(coordonnees, k)
 
