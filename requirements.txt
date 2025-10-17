@@ -1,0 +1,4 @@
+matplotlib~=3.10.7
+pip~=25.2
+attrs~=25.4.0
+protobuf~=6.33.0
